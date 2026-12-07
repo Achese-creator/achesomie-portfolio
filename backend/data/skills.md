@@ -1,96 +1,120 @@
 # Technical Skills
 
-This file describes Achesomie's practical technical skills and areas of
-experience. Distinguish hands-on project experience from familiarity
-with a tool; do not assume expert-level proficiency in every technology.
+This document describes Achesomie's technical skills and areas of
+practical project experience. Tool familiarity should not be interpreted
+as expert-level proficiency.
 
 ## Programming languages
 
-- Python
-- TypeScript
-- JavaScript
-- SQL fundamentals
+- Python.
+- JavaScript.
+- TypeScript.
+- SQL fundamentals.
 
-## Python and backend engineering
+## Backend engineering
 
-- FastAPI
-- REST API development
-- Pydantic and structured data validation
-- SQLAlchemy
-- Asynchronous Python
-- API testing with Postman
-- Pytest
-- Object-oriented programming
-- Git and GitHub
+- FastAPI and REST API development.
+- Pydantic schemas and data validation.
+- SQLAlchemy.
+- Asynchronous Python.
+- API integration and testing.
+- Pytest.
+- SQLite and PostgreSQL.
+- Object-oriented programming.
+- Git and GitHub.
 
-## Artificial intelligence and machine learning
+## Machine learning and data science
 
-- Scikit-learn
-- XGBoost
-- Pandas
-- NumPy
-- Feature engineering
-- Model evaluation and performance metrics
-- Explainable machine learning
-- SHAP
-- Classification and regression workflows
+- Scikit-learn.
+- XGBoost.
+- Pandas and NumPy.
+- Data cleaning and preprocessing.
+- Exploratory data analysis.
+- Feature engineering.
+- Classification and regression.
+- Model evaluation and performance metrics.
+- Explainable machine learning.
+- SHAP.
 
-## Generative AI and LLM application development
+## Generative AI and LLM engineering
 
-- Large language model APIs
-- Gemini
-- Groq
-- OpenRouter
-- Prompt engineering
-- Structured LLM outputs
-- Pydantic-based extraction workflows
-- Tool calling
-- AI agents
-- Retrieval-augmented generation (RAG)
-- LangChain
-- Model Context Protocol (MCP)
+- Large language model APIs.
+- Gemini.
+- Groq.
+- OpenRouter.
+- Prompt engineering.
+- Structured LLM outputs.
+- Pydantic-based extraction.
+- Tool calling.
+- AI-agent workflows.
+- LangChain.
+- Model Context Protocol (MCP).
 
-## Retrieval and data technologies
+## Retrieval and document intelligence
 
-- ChromaDB
-- FAISS
-- SQLite
-- PostgreSQL
+- Retrieval-augmented generation (RAG).
+- ChromaDB.
+- FAISS.
+- Document ingestion and processing.
+- Semantic retrieval.
+- Source-grounded question answering.
+- Evidence-aware response design.
 
 ## Frontend and application development
 
-- React
-- Next.js
-- Vite
-- Streamlit
-- TypeScript
-- Tailwind CSS
-- Framer Motion
+- React.
+- Next.js.
+- Vite.
+- TypeScript.
+- Tailwind CSS.
+- Streamlit.
+- Framer Motion.
 
-## Deployment and development tools
+## Databases and persistence
 
-- Git
-- GitHub
-- Vercel
-- Render
-- Postman
-- Linux and terminal-based development
+- SQLite.
+- PostgreSQL.
+- SQL fundamentals.
+- SQLAlchemy ORM.
+- Application data modelling.
+
+## Development and deployment tools
+
+- Git and GitHub.
+- Linux and terminal-based development.
+- Postman.
+- Vercel.
+- Render.
+- Ollama.
 
 ## Applied project experience
 
 Achesomie has applied these technologies in projects involving:
 
-- Multimodal medicine-package information extraction and evidence checks.
-- Document question answering and retrieval with source citations.
-- Resume-to-job matching and explainable scoring.
-- Supply-chain risk investigation and AI-assisted analysis.
-- Machine learning model development and evaluation.
+- Multimodal medicine-package information extraction and regulatory
+  evidence comparison through CONFAM.
+- OCR-based document processing and AI-generated study resources
+  through LearnLite.
+- Evidence-grounded opportunity briefs and eligibility assessment
+  through OpportunityKit.
+- Local document question answering and retrieval through Vault AI.
+- Weighted resume-to-job matching through TalentMatch AI.
+- Supply-chain data analysis and AI-assisted risk investigation
+  through SentinelAI.
+- Machine-learning classification, regression, and model evaluation.
 
-## Skills positioning
+## Primary engineering focus
 
-Achesomie's primary development focus is Python-based AI engineering:
-FastAPI services, LLM integrations, structured extraction, RAG,
-tool-calling workflows, and practical machine learning.
+Achesomie's primary development focus is Python-based applied AI
+engineering, particularly:
+
+- FastAPI backend services.
+- LLM API integration.
+- Structured information extraction.
+- Retrieval-augmented generation.
+- AI agents and tool calling.
+- Evidence-grounded AI workflows.
+- Practical machine-learning applications.
 
 Frontend technologies support the development of complete,
-user-facing AI applications.
+user-facing applications.

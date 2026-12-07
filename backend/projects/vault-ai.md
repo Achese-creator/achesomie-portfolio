@@ -1,65 +1,127 @@
 # Vault AI — Universal Document Agent
 
-## Project identity
-Vault AI is a privacy-focused document intelligence application built by
-Team Accelerators during the TAG AI Engineering Bootcamp. The team placed
-second in Project 1.
+## Project overview
 
-Alternative names: Vault AI, Universal Document Agent, document assistant,
-document intelligence, local RAG assistant.
+Vault AI is a privacy-focused document intelligence application
+developed by Team Accelerators during the TAG AI Engineering Bootcamp.
 
-## Problem
-People working with lengthy documents need a way to retrieve relevant
-information and compare content without manually searching every file.
-For sensitive documents, sending the content to an external AI service can
-also create privacy concerns.
+The team placed second in Project 1.
 
-## Purpose and workflow
-Vault AI lets users work with supported documents and ask questions about
-their content. Its intended workflow includes document ingestion, retrieval
-of relevant passages, source-grounded answers, and comparison across
-multiple documents.
+Alternative names: Vault AI, Universal Document Agent, document
+assistant, document intelligence, local RAG assistant.
 
-Supported formats in the project scope:
-- PDF
-- PowerPoint (PPTX)
-- Plain text (TXT)
-
-## AI and retrieval architecture
-- Local language-model inference using Ollama.
-- Llama 3.2:3b as the local language model.
-- Chroma for vector retrieval.
-- Retrieval selects relevant passages; reranking improves the ordering of
-  retrieved results before they are used to answer questions.
-- The described retrieval workflow uses an initial top-8 candidate set
-  followed by reranking to select the final top-k passages.
-- Answers are designed to be grounded in retrieved document content and
-  provide source citations.
-
-## Application architecture and technologies
-- Frontend: React.
-- Backend: FastAPI and Python.
-- Language model runtime: Ollama.
-- Vector database: Chroma.
-
-## Team and personal contribution
-Vault AI was a team project developed by Team Accelerators.
-Achesomie worked as the backend and architecture lead.
-The project placed second in the TAG AI Engineering Bootcamp Project 1.
-
-## Design priorities
-- Privacy through local model inference.
-- Retrieval grounded in uploaded document content.
-- Source citations to help users trace answers.
-- Comparison across multiple documents.
-- A practical interface for document question answering.
-
-## Repository
+GitHub:
 https://github.com/tag-ecosystemai/c1-accelerators-project-1
 
-## Answering guidance
-When asked about Vault AI, explain its document-question-answering purpose,
-local-first design, retrieval pipeline, citations, or multi-document
-comparison. Do not claim that it guarantees perfect privacy, perfect
-accuracy, or production-grade security. Distinguish project scope from
-features that have been independently verified as implemented.
+## Problem
+
+Working with lengthy documents can involve repeatedly searching for
+information, comparing sections, and locating supporting passages.
+
+Sending sensitive documents to external AI services can also raise
+privacy concerns.
+
+Vault AI explores a local-first approach to document question answering
+and retrieval.
+
+## Purpose and workflow
+
+Vault AI allows users to work with supported documents and ask
+questions about their contents.
+
+The documented workflow covers:
+
+1. Loading supported documents.
+2. Processing document content for retrieval.
+3. Retrieving passages relevant to a question.
+4. Using a language model to generate an answer.
+5. Providing source citations so users can trace the answer to
+   document content.
+6. Supporting comparison across multiple documents.
+
+Supported formats in the project scope:
+
+- PDF.
+- PowerPoint (PPTX).
+- Plain text (TXT).
+
+## AI and retrieval architecture
+
+- Local language-model inference through Ollama.
+- Llama 3.2:3b as the local language model.
+- Chroma for vector retrieval.
+- Retrieval of relevant document passages.
+- Reranking to improve the ordering of retrieved passages.
+- Source-grounded question answering with citations.
+
+The documented retrieval workflow uses an initial top-eight candidate
+set followed by reranking to select the final top-k passages.
+
+## Application architecture
+
+- Python backend.
+- FastAPI.
+- React frontend.
+- Ollama local model runtime.
+- Llama 3.2:3b.
+- Chroma vector database.
+
+## Engineering design
+
+### Local inference
+
+Ollama runs the language model locally, supporting the project's
+local-first design and reducing reliance on external model APIs
+for inference.
+
+### Retrieval-augmented generation
+
+The retrieval layer identifies document passages relevant to a
+user's question. Those passages provide context for the language
+model's response.
+
+### Reranking
+
+The documented pipeline reranks retrieved candidates to improve
+which passages are selected for answer generation.
+
+### Source citations
+
+Answers are designed to include references to relevant document
+content so users can inspect the supporting material.
+
+## Team and personal contribution
+
+Vault AI was developed by Team Accelerators during the TAG AI
+Engineering Bootcamp.
+
+Achesomie served as backend and architecture lead.
+
+The team placed second in TAG AI Engineering Bootcamp Project 1.
+
+## Design priorities
+
+- Local-first document processing and inference.
+- Retrieval grounded in uploaded document content.
+- Source citations for traceability.
+- Support for multiple document formats.
+- Comparison across documents.
+- A practical interface for document question answering.
+
+## Limitations
+
+Local inference does not automatically guarantee complete privacy
+or production-grade security. Model answers can still be incorrect,
+and retrieval may fail to identify relevant passages.
+
+Users should verify important answers against the original documents.
+
+## Chatbot guidance
+
+When discussing Vault AI, explain its document-question-answering
+purpose, local-first architecture, Ollama and Llama 3.2:3b inference,
+Chroma retrieval, reranking, source citations, and Achesomie's
+backend and architecture leadership.
+
+Do not claim perfect accuracy, guaranteed privacy, or production-grade
+security.

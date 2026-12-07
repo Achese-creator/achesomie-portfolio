@@ -3,51 +3,52 @@
 ## Project overview
 
 CONFAM is an independent AI-assisted medicine-package and regulatory
-evidence checker for Nigeria, developed by Achesomie as a solo capstone.
+evidence checker for Nigeria. Achesomie developed it as a solo capstone.
 
 Tagline: "NAFDAC verifies the number. CONFAM verifies the product."
 
-GitHub repository:
-https://github.com/Achese-creator/Confam
+GitHub: https://github.com/Achese-creator/Confam
+Live demo: https://confam-vb2a.vercel.app
 
 CONFAM is not a NAFDAC product, official service, or endorsed system.
 
-## Problem being addressed
+## Problem
 
-A medicine package can display a registration number that appears valid,
-but that number may belong to a different medicine.
+A medicine package may display a registration number that exists in a
+regulatory record but belongs to a different product.
 
-Checking whether a registration number exists is not enough. The product
-identity and other claims printed on the package also need to be compared
-with the available registration evidence.
+Checking whether a registration number exists is therefore insufficient.
+The product name, strength, dosage form, manufacturer, and other package
+claims also need to be compared with available registration evidence.
 
-CONFAM helps identify inconsistencies between medicine-package claims
-and available Nigerian medicine registration records and safety alerts.
+CONFAM addresses this problem by extracting medicine-package
+information and checking it against available Nigerian registration
+records and safety evidence.
 
-## How it works
+## User workflow
 
-1. A user submits photographs of a medicine package.
-2. The AI extraction workflow identifies relevant product information.
+1. The user submits photographs of a medicine package.
+2. The AI extraction workflow identifies relevant package information.
 3. Extracted information is returned in a structured format.
-4. Pydantic validation checks the structure of the extracted data.
+4. Pydantic schemas validate the extracted structure.
 5. The user can review the extracted information.
-6. Backend verification logic compares relevant claims against available
+6. Backend verification logic compares relevant claims with available
    registration records and safety evidence.
-7. The application presents discrepancies and supporting evidence.
+7. The application presents findings and supporting evidence.
 
-The multi-image extraction workflow supports up to six images in a
-single request.
+The multi-image extraction workflow supports up to six images in one
+request.
 
-## Information examined
+## Information extracted and examined
 
 Depending on image quality and available records, CONFAM can examine:
 
 - Product name and identity.
-- NAFDAC registration number (NRN).
+- NAFDAC Registration Number (NRN).
 - Product strength.
 - Dosage form.
 - Route of administration.
-- Manufacturer or regulatory holder/marketer information.
+- Manufacturer or regulatory holder/marketer.
 - Relevant registration and safety-alert evidence.
 
 ## Example verification scenario
@@ -55,82 +56,85 @@ Depending on image quality and available records, CONFAM can examine:
 A demonstration involving a BETACLOX package identified a registration
 number associated with a Mebendazole 500mg record.
 
-This illustrates the central problem CONFAM addresses: a registration
-number may correspond to a different product from the one printed on
-the package.
+This demonstrates why registration-number existence alone is not
+enough: the number must correspond to the product described on the
+package.
 
-The example is an illustration of a product-record mismatch, not a
-general claim about every product carrying that name.
+The example represents a product-record mismatch. It is not a
+general conclusion about every product carrying that name.
 
 ## Technical architecture
 
 - Python backend.
 - FastAPI REST API.
 - React frontend.
-- Gemini-powered structured image extraction.
-- Pydantic schemas and validation.
+- Gemini-powered image and information extraction.
+- Pydantic schemas and structured validation.
 - User review of extracted package information.
 - Deterministic backend comparison logic.
 - Live registry lookup with curated local-data fallback.
 - Agent-based tool calling.
 - SQLite demo data layer.
-- Telegram bot interface for submitting package images and receiving
-  results.
+- Telegram bot interface.
 
-## AI engineering design
+## AI engineering approach
 
-CONFAM separates AI extraction from verification.
+CONFAM separates probabilistic extraction from deterministic
+verification.
 
-The language model interprets package photographs and extracts claims
-into structured fields. Backend verification logic then compares those
-claims against available records.
+The AI model interprets package photographs and extracts claims into
+structured fields. Pydantic validates the output structure. Backend
+verification logic then compares the extracted claims against available
+records.
 
-This separation is important: an LLM-generated extraction is not itself
-proof that a medicine is registered or authentic.
+An AI-generated extraction is not proof that a medicine is registered
+or authentic. The verification stage is responsible for comparing
+claims with available evidence.
 
 ## Main capabilities
 
-- Multi-photo medicine-package extraction.
-- Structured extraction and schema validation.
+- Multi-image medicine-package extraction.
+- Structured LLM outputs.
+- Schema validation.
 - User review of extracted information.
 - Registration-number and product-detail comparison.
-- Evidence-aware reporting.
-- Registry lookup with curated local fallback.
+- Evidence-aware verification results.
+- Registry lookup and curated local-data fallback.
 - Agent-based tool calling.
 - Telegram bot access.
 
 ## Developer contribution
 
-CONFAM is Achesomie's solo capstone. He developed the application
-across its AI extraction workflow, backend verification, API,
-frontend integration, and Telegram interface.
+CONFAM is Achesomie's solo project. He developed the AI extraction
+workflow, backend verification logic, API, frontend integration,
+and Telegram interface.
 
-The project demonstrates applied AI engineering, multimodal
-information extraction, structured LLM outputs, backend development,
-tool calling, and evidence-grounded application design.
+The project demonstrates multimodal information extraction,
+structured LLM integration, backend engineering, tool calling,
+and evidence-grounded application design.
 
 ## Limitations and responsible use
 
 - CONFAM is independent and is not affiliated with or endorsed by NAFDAC.
 - Available registry evidence may not represent complete or current
   official registry coverage.
-- Curated local records are used as a fallback when applicable.
+- Curated local records are used as a fallback where applicable.
 - A mismatch is a reason for further investigation, not proof that a
   medicine is counterfeit.
 - A clean result does not prove that a medicine is genuine, safe, or
   approved.
-- Not every package date or batch detail is independently verified
-  against official records.
-- Image quality and AI extraction errors can affect results.
+- Not every batch number, expiry date, or package detail is independently
+  verified against official records.
+- Image quality and extraction errors can affect results.
 - Users should consult authoritative sources and qualified professionals
   when making medicine-safety decisions.
 
-## Chatbot response guidance
+## Chatbot guidance
 
-When asked about CONFAM, explain its purpose, photo-based extraction,
-structured validation, deterministic comparison, evidence reporting,
-registry lookup, and Telegram interface.
+When discussing CONFAM, explain the package-image workflow,
+structured extraction, Pydantic validation, user review, deterministic
+comparison, evidence reporting, registry lookup, and Telegram access.
 
-Clearly distinguish AI extraction from backend verification. Do not
-claim that CONFAM is an official NAFDAC service, guarantees authenticity,
-or provides complete regulatory coverage.
+Always distinguish extracted package claims from verified registry
+evidence. Never describe CONFAM as an official NAFDAC service or claim
+that it guarantees medicine authenticity or safety.

@@ -3,74 +3,96 @@
 ## Professional profile
 
 Yifieyeh Achesomie Goni is an AI/ML Engineer focused on applied AI
-engineering and building practical software solutions with Python,
-machine learning, and generative AI.
+engineering, machine learning, and practical software development with
+Python and generative AI.
 
-He is particularly interested in developing AI-powered applications,
-intelligent automation, retrieval-augmented generation (RAG), AI agents,
-and evidence-grounded workflows. His work combines model capabilities
-with structured data, backend services, and usable interfaces.
+His interests include AI-powered applications, intelligent automation,
+retrieval-augmented generation (RAG), AI agents, structured information
+extraction, and evidence-grounded systems.
 
-His professional direction is to build reliable AI systems that solve
-real problems rather than simply demonstrate model capabilities.
+He approaches AI engineering as the integration of models, data,
+backend services, evaluation, and user-facing applications. His focus
+is on building useful, testable software that addresses practical
+problems.
 
 ## Education
 
-- Bachelor of Science in Biochemistry, Rivers State University (2019–2024).
+- Bachelor of Science in Biochemistry, Rivers State University
+  (2019–2024).
 - Completed the National Youth Service Corps (NYSC) programme in 2025.
 
-His academic background in biochemistry contributes to his interest in
-healthcare-related technology and practical applications of AI in
-scientific and health contexts.
+His academic background informs his interest in healthcare technology,
+scientific information, and practical applications of AI.
 
-## Professional experience
-
-### Pharmacy Sales Representative — CareMart Pharmacy
-July 2025–Present
-
-Experience in a pharmacy environment, developing familiarity with
-medicine products, customer-facing communication, and pharmaceutical
-retail operations.
-
-### Medical Diagnostic Laboratory Internship
-July 2022–January 2023
-
-Six-month internship experience in a medical diagnostic laboratory.
-
-## AI and software development experience
+## Technical experience
 
 Achesomie has developed practical experience through independent
-learning, technical training, and hands-on projects.
+learning, technical training, collaborative engineering projects,
+internship work, and independent application development.
 
-His work includes:
+His experience includes:
 
-- Building REST APIs with Python and FastAPI.
-- Developing machine learning workflows, including data preparation,
-  feature engineering, model evaluation, and explainability.
-- Building generative AI applications using LLM APIs and structured
-  outputs.
-- Implementing retrieval-augmented generation and evidence-based
-  document workflows.
-- Developing AI agents and tool-calling workflows.
-- Connecting backend services to web interfaces and messaging platforms.
-- Testing, documenting, and deploying software applications.
+- Python programming and backend application development.
+- REST API design and implementation with FastAPI.
+- Data processing, feature engineering, and machine learning.
+- Classification, regression, model evaluation, and explainability.
+- Generative AI applications using large language model APIs.
+- Structured extraction and data validation with Pydantic.
+- Retrieval-augmented generation and document question answering.
+- AI agents, tool calling, and multi-step workflows.
+- Relational databases and application data persistence.
+- Frontend integration and full-stack application development.
+- Automated testing, documentation, and deployment.
 
 ## Selected projects
 
-- CONFAM: A solo AI-assisted medicine-package and regulatory evidence
-  checker for Nigeria.
-- Vault AI: A universal document intelligence application with local
-  LLM inference, retrieval, and source citations.
-- TalentMatch AI: An explainable resume-to-job matching application.
-- SentinelAI: A supply-chain intelligence project involving risk
-  investigation and AI-assisted workflows.
+### CONFAM
+An independent AI-assisted medicine-package and regulatory evidence
+checker for Nigeria. It extracts product information from package
+images and compares the extracted claims with available registration
+records and safety evidence.
 
-## Career interests
+### OpportunityKit
+An AI-powered opportunity intelligence application developed during
+the Santai Hackathon. It converts opportunity announcements into
+structured briefs and provides evidence-backed eligibility assessments.
 
-Achesomie is pursuing opportunities in AI engineering, applied machine
-learning, Python backend development, AI automation, RAG systems, and
-agentic applications.
+### LearnLite
+An AI-powered learning application that uses OCR, FastAPI, and LLM
+integration to transform learning materials into structured study
+resources.
 
-He is interested in contributing to engineering teams, building useful
-products, learning from experienced developers, and developing reliable
-AI systems for real-world use.
+### Vault AI
+A document intelligence application developed during the TAG AI
+Engineering Bootcamp. It uses local language-model inference and
+retrieval to support document question answering with source citations.
+
+### TalentMatch AI
+A collaborative recruitment-matching application that compares
+candidate resumes with job requirements using weighted criteria.
+
+### SentinelAI
+A collaborative supply-chain intelligence project focused on shipment
+risk investigation, data analysis, and AI-assisted decision support.
+
+## Professional milestones and credentials
+
+- Datheon Python and Generative AI & LangChain Internship —
+  Grade A+, 9.7/10.
+- TAG AI Engineering Bootcamp — completed.
+- Zetaris × SpaceXSI AI Data Harness Solution Developer —
+  credential received.
+- TechCrush Machine Learning Training — completed.
+- PMA Cohort 12 — accepted.
+- Wale University Hackathons — approved for Zero-Bandwidth and
+  Localized Learning.
+
+## Career direction
+
+Achesomie is focused on applied AI engineering, machine learning,
+Python backend development, generative AI, RAG systems, and AI
+automation.
+
+He is interested in contributing to engineering teams, developing
+reliable AI applications, and building software that connects
+technical capabilities with real user needs.
